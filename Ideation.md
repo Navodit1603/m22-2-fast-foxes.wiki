@@ -1,2 +1,1 @@
-## Ideation
-Our project is called. Many people want to find trending and good games to play. This project is a game rating website used to see which game is the best game. Lots of gamer get bored of other games and want to find trending games of 2022. This website will do the trick. Recommend your favorite game in the comment section for other players to see. Hope you enjoy our website!
+Our project is called. Many people want to find trending and good games to play. This project is a game rating website used to see which game is the best game. Lots of gamers get bored of other games and want to find trending games of 2022. This website will do the trick. Recommend your favorite game in the comment section for other players to see. Hope you enjoy our website!
