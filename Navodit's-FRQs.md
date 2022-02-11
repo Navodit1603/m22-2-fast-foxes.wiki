@@ -133,3 +133,23 @@
 * A function will repeat itself when it is called in the same function. 
 * The recursive method will create a call stack
 * The program will go down the call stack and then go back up. 
+
+# Reflection
+
+### Study Plan
+* Read Code from frqs and understand all the concepts used.
+* Make a Quizlet with the important vocab and learn the definitions.
+* Code more algorithms with concepts with less familiarity.
+* Test my knowledge by trying to teach it someone.
+* Review from Vocab Wiki.
+* Watch College Board Videos for more clarity.
+
+## Strengths and Weaknesses 
+### Strengths
+* I am able to interpret situations and understand what kind of process needs to take place.
+* I understand what method I need to use in order to complete this process. 
+* I am able to receive user data from the front end and return values from the backend to the front end. 
+### Weaknesses 
+* Need to improve on debugging.
+* Need to improve on harder java techniques, such as recursion and polymorphism. 
+* Need to comment more on code. 
