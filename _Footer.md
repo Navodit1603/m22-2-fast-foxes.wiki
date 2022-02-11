@@ -1,2 +1,0 @@
-## Ideation
-Our project is called. Many people want to find the best games to play. This project is a game rating website used to see which game is the best game to play. Lots of gamer. Recommend your favorite game in the comment section. Hope you enjoy our website.
