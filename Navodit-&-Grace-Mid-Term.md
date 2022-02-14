@@ -36,6 +36,9 @@ output:
 ```
 # Wrapper Classes, why wrap int, double
    * You can utilize methods on data types by creating a class for them (eg. Integer, Double). Concatenation, rules on mixed type Concatenation
+   * Wrapper Classes are capitalized and spelled out.
+        * int is a primitive data type, Integer is a wrapper class
+        * String is a wrapper class.
 
 ```
 Integer i = 20;
